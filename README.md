@@ -227,7 +227,7 @@ X-GNOME-Autostart-enabled=true
 
 ---
 
-## 🛡️ Security & Systemd Sandboxing
+## Security & Systemd Sandboxing
 
 `memflush.service` runs with systemd sandboxing directives enabled:
 
