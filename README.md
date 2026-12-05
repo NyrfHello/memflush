@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ memflush
+# memflush
 
 **Advanced Linux Memory Compaction & Cache Flush Utility**
 
@@ -18,7 +18,7 @@
 
 </div>
 
-## 🚀 Features
+## Features
 
 - **Proactive ZRAM Memory Offloading:** Unlike legacy scripts that only drop file caches, `memflush` uses Linux cgroups v2 (`memory.reclaim`) to proactively compress cold, dormant application pages into **ZRAM** swap.
 - **Kernel Zone Compaction:** Triggers proactive memory defragmentation (`compact_memory`) to satisfy high-order allocation requests, reducing system stutter during gaming and multitasking.
@@ -36,7 +36,7 @@ Preview in Hyprland*
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 Traditional tools only write to `/proc/sys/vm/drop_caches`, which only reclaims inactive file buffers. `memflush` operates across a 3-stage lifecycle to optimize both process heap and filesystem memory:
 
@@ -64,7 +64,7 @@ flowchart TD
 
 ---
 
-## 📊 Before & After Preview
+## Before & After Preview
 
 Here is an example run on a desktop under active multitasking:
 
@@ -88,7 +88,7 @@ Swap (zram0):  7.4Gi       840Mi       6.6Gi
 
 ---
 
-## 📦 Installation Matrix
+## Installation Matrix
 
 Choose the installation method suited to your distribution:
 
@@ -131,7 +131,7 @@ sudo ./install.sh
 
 ---
 
-## 💻 CLI Usage
+## CLI Usage
 
 Open any terminal and run:
 
@@ -156,7 +156,7 @@ man memflush
 
 ---
 
-## ⌨️ Desktop Keybindings
+## Desktop Keybindings
 
 Bind `memflush` to a key combination (e.g. `Super + Shift + Backspace`) for on-demand memory clearing during gaming or heavy workloads:
 
@@ -198,7 +198,7 @@ bindsym $mod+Shift+BackSpace exec memflush
 
 ---
 
-## ⚡ The 8-Second Boot Trim
+## The 8-Second Boot Trim
 
 After booting, Linux retains hundreds of initialization files, icons, and fonts in active memory. You can automatically reclaim this RAM after reaching the desktop:
 
@@ -240,7 +240,7 @@ For details on security boundaries and private vulnerability reporting, see [SEC
 
 ---
 
-## 🗑️ Uninstallation
+## Uninstallation
 
 To cleanly remove `memflush`, service units, documentation, and permission rules:
 
@@ -254,7 +254,7 @@ sudo ./uninstall.sh
 
 ---
 
-## 🤝 Contributing & Governance
+## Contributing & Governance
 
 Contributions, bug reports, and optimizations are welcome!
 - Review [CONTRIBUTING.md](CONTRIBUTING.md) for testing guidelines and Conventional Commits standards.
@@ -263,6 +263,6 @@ Contributions, bug reports, and optimizations are welcome!
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE) — see the [LICENSE](LICENSE) file for details.
